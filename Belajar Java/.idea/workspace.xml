@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3ca06a11-87f9-4b29-bcce-b66ea8e7eb0b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Project UTS Kelompok 5" beforeDir="false" afterPath="$PROJECT_DIR$/../Project UTS Kelompok 5" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3800780178766416" />
+      <entry key="MS500" value="2.4170952920658664" />
+      <entry key="S2" value="3.21637845725557" />
+      <entry key="S5" value="4.711136559239025" />
+      <entry key="S10" value="6.1670437213187705" />
+      <entry key="S30" value="7.8396655150439765" />
+      <entry key="S60" value="8.482814895343566" />
+      <entry key="M2" value="9.430977929401273" />
+      <entry key="M5" value="12.57154086891284" />
+      <entry key="M10" value="15.546326714049554" />
+      <entry key="M15" value="17.00869700650352" />
+      <entry key="M30" value="18.8008907148731" />
+      <entry key="H1" value="19.844097804747722" />
+      <entry key="H2" value="20.40721138803601" />
+      <entry key="H4" value="20.699798077035567" />
+      <entry key="D1" value="20.949428958705514" />
+      <entry key="W1" value="20.99276229203786" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="6.620849306980628E-296" />
+      <entry key="S2" value="2.0145036340149546E-74" />
+      <entry key="S5" value="4.840472345134508E-30" />
+      <entry key="S10" value="3.3673593297504826E-15" />
+      <entry key="S30" value="3.6165241602973674E-5" />
+      <entry key="S60" value="0.013020313444954527" />
+      <entry key="M2" value="0.2530269998484591" />
+      <entry key="M5" value="1.512770587052003" />
+      <entry key="M10" value="2.7493226232579593" />
+      <entry key="M15" value="3.355635328932894" />
+      <entry key="M30" value="4.095964645793385" />
+      <entry key="H1" value="4.525421732505005" />
+      <entry key="H2" value="4.756784980043377" />
+      <entry key="H4" value="4.876873714617026" />
+      <entry key="D1" value="4.979264768508046" />
+      <entry key="W1" value="4.9970325359385885" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.341809052908962" />
+      <entry key="MS500" value="2.402102951937903" />
+      <entry key="S2" value="3.2111068783063494" />
+      <entry key="S5" value="4.70776536401099" />
+      <entry key="S10" value="6.164675448404701" />
+      <entry key="S30" value="7.838629026986132" />
+      <entry key="S60" value="8.494695332901289" />
+      <entry key="M2" value="9.678185427626888" />
+      <entry key="M5" value="14.070723670902353" />
+      <entry key="M10" value="18.283259380331945" />
+      <entry key="M15" value="20.354233857878498" />
+      <entry key="M30" value="22.890680594653738" />
+      <entry key="H1" value="24.366105033874085" />
+      <entry key="H2" value="25.162200909631864" />
+      <entry key="H4" value="25.57575115870088" />
+      <entry key="D1" value="25.928537032618163" />
+      <entry key="W1" value="25.989772362310656" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LihPtuHndQFRc7aTnEHunOwvrt" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Debug",
+    "Application.tutorial.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "D:/belajar coding/Belajar Java/src/Main.java",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.tutorial">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="UNNAMED_CLASS_CONFIGURATION" value="true" />
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="Belajar Java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="tutorial" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="tutorial.tutorial" />
+      <module name="Belajar Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tutorial.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.tutorial" />
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3ca06a11-87f9-4b29-bcce-b66ea8e7eb0b" name="Changes" comment="" />
+      <created>1793942775639</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793942775639</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
