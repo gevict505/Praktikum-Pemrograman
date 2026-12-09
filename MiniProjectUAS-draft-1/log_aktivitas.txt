@@ -1,0 +1,42 @@
+2026-12-05 14:12:58 | Program dijalankan
+2026-12-05 14:15:23 | Program dijalankan
+2026-12-05 14:21:01 | Tambah data NRP 3226600070
+2026-12-05 14:21:24 | Program selesai
+2026-12-05 14:21:35 | Program dijalankan
+2026-12-05 14:22:06 | Program selesai
+2026-12-05 14:22:12 | Program dijalankan
+2026-12-05 14:22:43 | Tambah data NRP 3226600070
+2026-12-05 14:22:49 | Simpan 11 data ke file
+2026-12-05 14:24:49 | Proses seleksi 11 mahasiswa
+2026-12-05 14:29:03 | Hapus data NRP 3226600070
+2026-12-05 14:29:17 | Program dijalankan
+2026-12-05 14:29:28 | Hapus data NRP 3226600070
+2026-12-05 14:29:38 | Simpan 10 data ke file
+2026-12-05 14:31:33 | Program selesai
+2026-12-05 14:31:35 | Program dijalankan
+2026-12-05 14:31:43 | Simpan 10 data ke file
+2026-12-05 14:32:17 | Proses seleksi 10 mahasiswa
+2026-12-05 14:32:36 | Simpan 10 data ke file
+2026-12-05 14:32:58 | Program selesai
+2026-12-05 16:06:36 | Program dijalankan
+2026-12-05 16:07:35 | Simpan 10 data ke file
+2026-12-05 16:08:58 | Proses seleksi 10 mahasiswa
+2026-12-05 16:10:22 | Simpan 10 data ke file
+2026-12-05 16:12:15 | Baca 10 data dari file
+2026-12-05 16:14:29 | Simpan laporan ke file
+2026-12-05 16:14:34 | Program selesai
+2026-12-05 16:15:33 | Program dijalankan
+2026-12-05 16:16:14 | Tambah data NRP 3226600070
+2026-12-05 16:17:14 | Ubah data NRP 3226600070
+2026-12-05 16:17:33 | Simpan 11 data ke file
+2026-12-05 16:17:55 | Hapus data NRP 3226600070
+2026-12-05 16:17:58 | Simpan 10 data ke file
+2026-12-05 16:18:43 | Proses seleksi 10 mahasiswa
+2026-12-05 16:18:52 | Program selesai
+2026-12-09 17:37:38 | Program dijalankan
+2026-12-09 17:41:24 | Program dijalankan
+2026-12-09 17:42:28 | Tambah data NRP 3226600070
+2026-12-09 17:42:54 | Simpan 11 data ke file
+2026-12-09 17:43:05 | Proses seleksi 11 mahasiswa
+2026-12-09 17:44:08 | Program dijalankan
+2026-12-09 17:44:13 | Program selesai

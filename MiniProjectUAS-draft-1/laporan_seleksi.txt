@@ -1,0 +1,28 @@
+================================================================
+              LAPORAN SELEKSI BEASISWA
+================================================================
+Kriteria seleksi
+  IPK minimum           : 3.00
+  Semester minimum      : 3
+  Penghasilan maksimum  : Rp 5.000.000
+
+Rekapitulasi
+  Total mahasiswa       : 10
+  Memenuhi kriteria     : 4 (40.0%)
+  Tidak memenuhi        : 6 (60.0%)
+  Belum diproses        : 0
+  IPK rata-rata         : 3.22
+  IPK tertinggi         : 3.85 (Citra Lestari)
+  IPK terendah          : 2.50 (Gita Maharani)
+
+Penyebab tidak memenuhi (satu mahasiswa bisa punya lebih dari satu)
+  IPK di bawah minimum  : 3
+  Semester belum cukup  : 2
+  Penghasilan melebihi  : 3
+
+Daftar mahasiswa yang memenuhi kriteria (urut IPK)
+   1. 3226600011 Andi Pratama        IPK 3.75
+   2. 3226600017 Fajar Nugroho       IPK 3.60
+   3. 3226600012 Siti Rahmawati      IPK 3.20
+   4. 3226600013 Budi Santoso        IPK 3.00
+================================================================

@@ -1,0 +1,12 @@
+KRITERIA|3.00|3|5000000
+3226600011|1|1|Memenuhi semua kriteria.
+3226600012|1|1|Memenuhi semua kriteria.
+3226600013|1|1|Memenuhi semua kriteria.
+3226600014|1|0|Semester 2 belum mencapai 3
+3226600015|1|0|IPK 2.85 di bawah minimum 3.00
+3226600016|1|0|Penghasilan Rp 7.500.000 melebihi batas Rp 5.000.000
+3226600017|1|1|Memenuhi semua kriteria.
+3226600018|1|0|IPK 2.50 di bawah minimum 3.00; Semester 1 belum mencapai 3; Penghasilan Rp 6.000.000 melebihi batas Rp 5.000.000
+3226600019|1|0|IPK 2.99 di bawah minimum 3.00
+3226600020|1|0|Penghasilan Rp 5.000.001 melebihi batas Rp 5.000.000
+3226600070|0|0|
